@@ -1,0 +1,2 @@
+# OmniMind
+Train the mind
